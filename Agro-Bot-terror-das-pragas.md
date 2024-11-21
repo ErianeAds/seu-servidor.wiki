@@ -1,0 +1,1 @@
+Bem-vindo ao seu wiki-servidor! ![ IMG_3526](https://github.com/user-attachments/assets/79058df4-c15f-4457-9a33-99fbbe47b14f) 
